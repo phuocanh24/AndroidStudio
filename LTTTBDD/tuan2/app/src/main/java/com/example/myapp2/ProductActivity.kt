@@ -1,7 +1,9 @@
 package com.example.myapp2
+
 import android.content.Intent
 import android.os.Bundle
-import android.widget.*
+import android.widget.Button
+import android.widget.EditText
 import androidx.appcompat.app.AppCompatActivity
 
 class ProductActivity : AppCompatActivity() {
@@ -12,31 +14,24 @@ class ProductActivity : AppCompatActivity() {
 
         val edtName = findViewById<EditText>(R.id.edtName)
         val edtNumber = findViewById<EditText>(R.id.edtNumber)
-        val btnSendDetail = findViewById<Button>(R.id.btnSendDetail)
-        val btnSendList = findViewById<Button>(R.id.btnSendList)
+        val btnDetail = findViewById<Button>(R.id.btnSendDetail)
+        val btnList = findViewById<Button>(R.id.btnSendList)
 
-        btnSendDetail.setOnClickListener {
+        btnDetail.setOnClickListener {
             val number = edtNumber.text.toString()
             if (number.length == 10) {
-                val intent = Intent(this, ProductDetailActivity::class.java)
-                intent.putExtra("name", edtName.text.toString())
-                intent.putExtra("number", number)
-                startActivity(intent)
-            } else {
-                Toast.makeText(this, "Number phải đủ 10 chữ số", Toast.LENGTH_SHORT).show()
+                val i = Intent(this, ProductDetailActivity::class.java)
+                i.putExtra("name", edtName.text.toString())
+                i.putExtra("number", number)
+                startActivity(i)
             }
         }
 
-        btnSendList.setOnClickListener {
-            val number = edtNumber.text.toString()
-            if (number.length <= 10) {
-                val product = Product(edtName.text.toString(), number)
-                val intent = Intent(this, ProductListActivity::class.java)
-                intent.putExtra("product", product)
-                startActivity(intent)
-            } else {
-                Toast.makeText(this, "Number không được quá 10 chữ số", Toast.LENGTH_SHORT).show()
-            }
+        btnList.setOnClickListener {
+            val product = Product(edtName.text.toString(), edtNumber.text.toString())
+            val i = Intent(this, ProductListActivity::class.java)
+            i.putExtra("product", product)
+            startActivity(i)
         }
     }
 }

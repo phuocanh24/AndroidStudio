@@ -1,4 +1,3 @@
-// ProductDetailActivity.kt
 package com.example.myapp2
 
 import android.content.Intent
@@ -14,17 +13,17 @@ class ProductDetailActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_product_detail)
 
-        val tvInfo = findViewById<TextView>(R.id.tvInfo)
+        val txt = findViewById<TextView>(R.id.txtInfo)
         val btnCall = findViewById<Button>(R.id.btnCall)
 
         val name = intent.getStringExtra("name")
         val number = intent.getStringExtra("number")
 
-        tvInfo.text = "$name - $number"
+        txt.text = "$name - $number"
 
         btnCall.setOnClickListener {
-            val callIntent = Intent(Intent.ACTION_DIAL, Uri.parse("tel:$number"))
-            startActivity(callIntent)
+            val i = Intent(Intent.ACTION_DIAL, Uri.parse("tel:$number"))
+            startActivity(i)
         }
     }
 }
