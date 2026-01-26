@@ -1,0 +1,7 @@
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\bin\Debug\BFS1.exe.config
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\bin\Debug\BFS1.exe
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\bin\Debug\BFS1.pdb
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\obj\Debug\BFS1.csproj.AssemblyReference.cache
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\obj\Debug\BFS1.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\obj\Debug\BFS1.exe
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\BFS1\obj\Debug\BFS1.pdb

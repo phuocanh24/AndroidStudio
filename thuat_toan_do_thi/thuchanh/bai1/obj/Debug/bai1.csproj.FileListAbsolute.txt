@@ -1,0 +1,8 @@
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\bin\Debug\bai1.exe.config
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\bin\Debug\bai1.exe
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\bin\Debug\bai1.pdb
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\obj\Debug\bai1.csproj.AssemblyReference.cache
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\obj\Debug\bai1.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\obj\Debug\bai1.exe
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\obj\Debug\bai1.pdb
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\TTDT\bai1\obj\Debug\bai1.exe.config

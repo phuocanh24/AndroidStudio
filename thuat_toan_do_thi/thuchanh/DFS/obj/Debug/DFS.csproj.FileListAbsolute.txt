@@ -1,0 +1,7 @@
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\bin\Debug\DFS.exe.config
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\bin\Debug\DFS.exe
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\bin\Debug\DFS.pdb
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\obj\Debug\DFS.csproj.AssemblyReference.cache
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\obj\Debug\DFS.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\obj\Debug\DFS.exe
+C:\Users\ASUS\Downloads\PHUOCANH\Nam3\thuat_toan_do_thi\thuchanh\DFS\DFS\obj\Debug\DFS.pdb
